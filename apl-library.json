@@ -1,20 +1,20 @@
 {
-  "name": "api_json_cleaner",
-  "package": "api-json-cleaner",
-  "version": "1.0.0",
-  "title": "مكتبة api_json_cleaner — مكتبة api_json_cleaner للغة APL للغة APL",
-  "description": "مكتبة api_json_cleaner للغة APL. كلمات عربية للغة APL تلف حزمة api_json_cleaner.",
-  "entry": "api_json_cleaner_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "api-json-cleaner"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "api_json_cleaner"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-api_json_cleaner"
+ "name": "api_json_cleaner",
+ "package": "api-json-cleaner",
+ "version": "1.0.0",
+ "title": "مكتبة api_json_cleaner للغة APL",
+ "description": "مكتبة api_json_cleaner للغة APL. كلمات عربية للغة APL تلف حزمة api_json_cleaner.",
+ "entry": "api_json_cleaner_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "api-json-cleaner"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "api_json_cleaner"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-api_json_cleaner"
 }
